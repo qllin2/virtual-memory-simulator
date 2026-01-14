@@ -1,0 +1,37 @@
+# ===== C / Make build artifacts =====
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Binaries produced by this project
+translate
+
+# ===== Debug / profiling / crash dumps =====
+*.dSYM/
+*.dSYM
+core
+core.*
+vgcore.*
+valgrind.log
+gmon.out
+
+# ===== Editor / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Tooling / generated metadata =====
+compile_commands.json
+build/
+cmake-build-*/
+
+# Keep expected outputs under cases/ (do not ignore them)
+!cases/**/*.out
