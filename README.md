@@ -39,6 +39,7 @@ graph TD;
     PT -->|Mapped| PA;
     PT -->|Page Fault| Handler[FIFO Eviction Handler];
     Handler -->|Update| TLB;
+```
 
 ## Usage
 
